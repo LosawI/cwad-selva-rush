@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<head>
+   <link rel="stylesheet" href="./styles/contact.css">
+   <title>Selva Rush - Reservation</title>
+   <style>
+   </style>
+</head>
+<body>
+   <header>
+      <h1>Selva Rush</h1>
+      <img class="logo" src="./images/logo.png" alt="Logo Selva Rush">
+      <nav>
+         <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="activites.html">Activites</a></li>
+            <li><a href="karting.html">Karting</a></li>
+            <li><a href="paintball.html">Paintball</a></li>
+            <li><a href="escapegame.html">Escape Game</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+            <li><a href="contact.html">Contact</a></li>
+         </ul>
+      </nav>
+   </header>
+   <main>
+      <div class="shadow-box" id="shadow-box">
+         <div class="shadow">
+            <div class="Success">
+               <span class="closebtn" onclick="document.getElementById('shadow-box').style.display='none';">&times;</span>
+               Félicitations ! Votre réservation au parc Selva Rush a été confirmée. Préparez-vous à plonger dans un univers futuriste et palpitant. Nous avons hâte de vous accueillir pour une expérience inoubliable !
+            </div>
+         </div>
+      </div>
+      <div class="row">
+         <div class="column">
+            <h1 class="reservez">Réservez !</h1>
+            <form class="form_reserver">
+               <label class="label_reserver" for="activite">
+               Activité 
+               </label>
+               <select id="activite" name="u_activite" class="input_reserver">
+                  <option value="paintball">Paintball</option>
+                  <option value="escape">Escape Game</option>
+                  <option value="karting">Karting</option>
+               </select>
+               <label class="label_reserver" for="date">
+               Date de réservation
+               </label>
+               <input type="date" id="date" name="date_reserver" class="input_reserver" />
+               <label class="label_reserver" for="heure">
+               Horaire de début de la session
+               </label>
+               <select id="heure" name="horaire" class="input_reserver">
+                  <option value=9>9h00</option>
+                  <option value=10>10h00</option>
+                  <option value=11>11h00</option>
+                  <option value=12>12h00</option>
+                  <option value=13>13h00</option>
+                  <option value=14>14h00</option>
+                  <option value=15>15h00</option>
+                  <option value=16>16h00</option>
+                  <option value=17>17h00</option>
+                  <option value=18>18h00</option>
+                  <option value=19>19h00</option>
+                  <option value=20>20h00</option>
+                  <option value=21>21h00</option>
+                  <option value=22>22h00</option>
+                  <option value=23>23h00</option>
+               </select>
+               <label class="label_reserver" for="tel">
+               Numéro de téléphone
+               </label>
+               <input type="tel" id="tel" name="num_tel" pattern="[0-9][10]" required class="input_reserver" />
+               <label class="label_reserver" for="Nom_per">
+               Nombre prévu de personnes
+               </label>
+               <input type="number" id="Nom_per" name="nombre_personne" class="input_reserver" />
+               <div class="reserver">
+                  <a class="button" href="#" style="--color:#1e9bff;" onclick="document.getElementById('shadow-box').style.display='block';">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  Réserver
+                  </a>
+               </div>
+            </form>
+         </div>
+         <div class="column2">
+            <div class="row-src">
+               <p>Karting</p>
+               <img src="./images/karting.png" alt="Karting">
+            </div>
+            <div class="row-src">
+               <img src="./images/paintball.png" alt="Paintball">
+               <p>Paintball</p>
+            </div>
+            <div class="row-src">
+               <p>Escape Game</p>
+               <img src="./images/escapegame.png" alt="EscapeGame">
+            </div>
+         </div>
+      </div>
+      <footer>
+         <div class="div_lien"> 
+            <a href="./rapport.pdf">
+            <img class="pdf" src="./images/pdf.png" alt="PDF">
+            </a>
+            <a href="./rapport.docx">
+            <img class="pdf" src="./images/word.png" alt="Word">
+            </a>
+         </div>
+         <div class="div_p">
+            <p>Bilal El Mokhtari - Song Li - Wikum Rajapaksa</p>
+         </div>
+         <div class="div_logo_iut"> 
+            <img  class="iut" src="./images/logo_iut.png" alt="LOGO IUT">
+         </div>
+      </footer>
+   </main>
+</body>
